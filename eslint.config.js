@@ -17,10 +17,13 @@ export default antfu(
       'e18e/prefer-static-regex': 'off',
       'eslint-comments/no-unlimited-disable': 'off',
       'curly': ['error', 'all'],
-      'ts/no-unused-expressions': ['error', {
-        allowShortCircuit: true,
-        allowTernary: true,
-      }],
+      'ts/no-unused-expressions': [
+        'error',
+        {
+          allowShortCircuit: true,
+          allowTernary: true,
+        },
+      ],
     },
   },
   {
@@ -28,9 +31,18 @@ export default antfu(
       '**/*.vue',
     ],
     rules: {
-      'vue/block-order': ['error', {
-        order: ['route', 'i18n', 'script', 'template', 'style'],
-      }],
+      'vue/block-order': [
+        'error',
+        {
+          order: [
+            'route',
+            'i18n',
+            'script',
+            'template',
+            'style',
+          ],
+        },
+      ],
     },
   },
   {

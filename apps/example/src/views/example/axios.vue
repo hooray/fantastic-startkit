@@ -12,8 +12,14 @@ const loading = ref(false)
 async function getInfo() {
   loading.value = true
   try {
-    const [res1, res2] = await Promise.all([apiNews.list(), apiNews.list()])
-    news.value = [...res1.data.list, ...res2.data.list]
+    const [res1, res2] = await Promise.all([
+      apiNews.list(),
+      apiNews.list(),
+    ])
+    news.value = [
+      ...res1.data.list,
+      ...res2.data.list,
+    ]
   }
   finally {
     loading.value = false

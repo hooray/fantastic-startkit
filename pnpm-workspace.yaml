@@ -1,7 +1,7 @@
-autoInstallPeers: true
+ignoreWorkspaceRootCheck: true
 catalogMode: prefer
 cleanupUnusedCatalogs: true
-ignoreWorkspaceRootCheck: true
+autoInstallPeers: true
 shamefullyHoist: true
 shellEmulator: true
 verifyDepsBeforeRun: prompt
@@ -10,75 +10,78 @@ packages:
   - packages/*
   - apps/*
   - docs
-catalog:
-  '@antfu/eslint-config': ^9.3.0
-  '@clack/prompts': ^1.7.0
-  '@faker-js/faker': ^10.6.0
-  '@iconify/json': ^2.2.521
-  '@iconify/vue': ^5.0.1
-  '@spiriit/vite-plugin-svg-spritemap': ^7.2.0
-  '@stylistic/stylelint-config': ^5.0.0
-  '@types/cross-spawn': ^6.0.6
-  '@types/node': ^26.4.0
-  '@types/nprogress': ^0.2.3
-  '@types/qs': ^6.15.1
-  '@unocss/eslint-plugin': ^66.8.1
-  '@vitejs/plugin-vue': ^6.0.8
-  '@vitejs/plugin-vue-jsx': ^5.1.6
-  '@vue/tsconfig': ^0.9.1
-  autoprefixer: ^10.5.4
-  axios: ^1.20.0
-  boxen: ^8.0.1
-  cross-spawn: ^7.0.6
-  dayjs: ^1.11.23
-  eruda: ^3.4.3
-  eslint: ^10.9.1
-  http-server: ^14.1.1
-  lint-staged: ^17.3.0
-  medium-zoom: ^1.1.0
-  mitt: ^3.0.1
-  npm-run-all2: ^9.0.3
-  nprogress: ^0.2.0
-  picocolors: ^1.1.1
-  pinia: ^4.0.3
-  pinia-plugin-persistedstate: ^4.7.1
-  postcss: ^8.5.26
-  postcss-nested: ^8.0.1
-  qs: ^6.15.3
-  sass-embedded: ^1.103.1
-  simple-git-hooks: ^2.13.1
-  stylelint: ^17.14.1
-  stylelint-config-recess-order: ^7.8.0
-  stylelint-config-standard-scss: ^17.0.0
-  stylelint-config-standard-vue: ^2.0.0
-  stylelint-scss: ^7.2.0
-  svgo: ^4.1.0
-  taze: ^21.1.0
-  tsx: ^4.23.12
-  typescript: ^6.0.3
-  unocss: ^66.8.1
-  unplugin-auto-import: ^21.1.0
-  unplugin-turbo-console: ^2.3.3
-  unplugin-vue-components: ^32.1.0
-  vconsole: ^3.15.1
-  vite: ^8.2.2
-  vite-plugin-archiver: ^0.4.1
-  vite-plugin-banner: ^0.8.1
-  vite-plugin-compression2: ^2.5.3
-  vite-plugin-env-parse: ^1.0.15
-  vite-plugin-fake-server: ^2.2.4
-  vite-plugin-pages: ^0.33.3
-  vite-plugin-vue-devtools: ^8.2.1
-  vite-plugin-vue-layouts-next: ^2.1.0
-  vue: ^3.5.42
-  vue-router: ^5.2.0
-  vue-tsc: ^3.3.11
-catalogs:
-  docs:
-    vitepress: ^1.6.4
-    vitepress-plugin-comment-with-giscus: ^1.1.15
+
 allowBuilds:
   '@parcel/watcher': true
   core-js: true
   esbuild: true
   simple-git-hooks: true
+
+catalog:
+  '@antfu/eslint-config': ^10.0.0
+  '@clack/prompts': ^1.9.0
+  '@faker-js/faker': ^10.6.0
+  '@iconify/json': ^2.2.561
+  '@iconify/vue': ^5.0.5
+  '@spiriit/vite-plugin-svg-spritemap': ^7.2.0
+  '@stylistic/stylelint-config': ^5.0.0
+  '@types/cross-spawn': ^6.0.6
+  '@types/node': ^26.6.7
+  '@types/nprogress': ^0.2.3
+  '@types/qs': ^6.15.1
+  '@unocss/eslint-plugin': ^66.13.0
+  '@vitejs/plugin-vue': ^6.0.11
+  '@vitejs/plugin-vue-jsx': ^5.1.6
+  '@vue/tsconfig': ^0.9.1
+  autoprefixer: ^10.7.0
+  axios: ^1.21.1
+  boxen: ^9.0.0
+  cross-spawn: ^7.0.6
+  dayjs: ^1.11.23
+  eruda: ^3.4.3
+  eslint: ^10.15.0
+  http-server: ^14.1.1
+  lint-staged: ^17.6.2
+  medium-zoom: ^1.1.2
+  mitt: ^3.0.1
+  npm-run-all2: ^9.1.0
+  nprogress: ^0.2.0
+  picocolors: ^1.1.1
+  pinia: ^4.1.0
+  pinia-plugin-persistedstate: ^4.7.1
+  postcss: ^8.5.33
+  postcss-nested: ^9.0.1
+  qs: ^6.17.1
+  sass-embedded: ^1.108.2
+  simple-git-hooks: ^2.14.0
+  stylelint: ^18.1.0
+  stylelint-config-recess-order: ^7.10.1
+  stylelint-config-standard-scss: ^18.0.0
+  stylelint-config-standard-vue: ^2.0.0
+  stylelint-scss: ^7.5.0
+  svgo: ^4.1.0
+  taze: ^21.3.0
+  tsx: ^4.23.15
+  typescript: ^6.0.3
+  unocss: ^66.13.0
+  unplugin-auto-import: ^21.1.0
+  unplugin-turbo-console: ^3.0.0
+  unplugin-vue-components: ^32.1.0
+  vconsole: ^3.15.1
+  vite: ^8.3.8
+  vite-plugin-archiver: ^0.4.1
+  vite-plugin-banner: ^0.8.1
+  vite-plugin-compression2: ^2.5.4
+  vite-plugin-env-parse: ^1.0.15
+  vite-plugin-fake-server: ^2.2.4
+  vite-plugin-pages: ^0.33.3
+  vite-plugin-vue-devtools: ^8.2.1
+  vite-plugin-vue-layouts-next: ^3.3.1
+  vue: ^3.5.46
+  vue-router: ^5.5.1
+  vue-tsc: ^3.3.14
+
+catalogs:
+  docs:
+    vitepress: ^1.6.4
+    vitepress-plugin-comment-with-giscus: ^1.1.15

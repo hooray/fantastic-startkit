@@ -6,9 +6,18 @@ export default defineConfig({
   lang: 'zh-CN',
   base: '/fantastic-startkit/',
   head: [
-    ['meta', { name: 'keywords', content: 'vue,vite,router,vuex,pinia,typescript,template,startkit,starter,启动套件,模板' }],
-    ['keywords', { content: 'vue,vite,router,vuex,pinia,typescript,template,startkit,starter,启动套件,模板' }],
-    ['description', { content: '一款简单好用的 Vue3 项目启动套件' }],
+    [
+      'meta',
+      { name: 'keywords', content: 'vue,vite,router,vuex,pinia,typescript,template,startkit,starter,启动套件,模板' },
+    ],
+    [
+      'keywords',
+      { content: 'vue,vite,router,vuex,pinia,typescript,template,startkit,starter,启动套件,模板' },
+    ],
+    [
+      'description',
+      { content: '一款简单好用的 Vue3 项目启动套件' },
+    ],
   ],
   themeConfig: {
     footer: {

@@ -10,7 +10,9 @@ function reload() {
 
 watch(() => settingsStore.title, () => {
   const title = settingsStore.title
-  document.title = title ? `${title} - ${import.meta.env.VITE_APP_TITLE}` : import.meta.env.VITE_APP_TITLE
+  document.title = title
+    ? `${title} - ${import.meta.env.VITE_APP_TITLE}`
+    : import.meta.env.VITE_APP_TITLE
 }, {
   immediate: true,
 })
